@@ -2,19 +2,17 @@
 
 Welcome to my GitHub profile! I'm a passionate IT professional with expertise in cloud infrastructure, networking, and automation.
 
-### 🏆 Professional Certifications
+## 🎓 Certifications
 
-<div align="center">
-
-![AWS Solutions Architect](https://img.shields.io/badge/AWS-Solutions%20Architect%20Associate-FF9900?style=for-the-badge)
-![AWS SysOps](https://img.shields.io/badge/AWS-SysOps%20Administrator%20Associate-FF9900?style=for-the-badge)
-![Terraform](https://img.shields.io/badge/HashiCorp-Terraform%20Associate-7B42BC?style=for-the-badge&logo=terraform&logoColor=white)
-![RHCE](https://img.shields.io/badge/Red%20Hat-RHCE%20%C2%B7%20RHEL%205-EE0000?style=for-the-badge&logo=redhat&logoColor=white)
-![CCNA](https://img.shields.io/badge/Cisco-CCNA-1BA0D7?style=for-the-badge&logo=cisco&logoColor=white)
-![Datadog](https://img.shields.io/badge/Datadog-Fundamentals-632CA6?style=for-the-badge&logo=datadog&logoColor=white)
-![IBM AIX](https://img.shields.io/badge/IBM-AIX%206.1%20System%20Administrator-1261FE?style=for-the-badge)
-![HP-UX](https://img.shields.io/badge/HP-HP--UX%2011i%20v3%20Administrator-0096D6?style=for-the-badge&logo=hp&logoColor=white)
-![ITIL](https://img.shields.io/badge/PeopleCert-ITIL%20Foundation-FF6B35?style=for-the-badge)
+- Red Hat Certified Engineer (RHCE): Red Hat Enterprise Linux 5
+- Cisco Certified Network Associate (CCNA)
+- HashiCorp Certified: Terraform Associate
+- AWS Certified Solutions Architect – Associate
+- AWS Certified SysOps Administrator – Associate
+- Datadog Fundamentals
+- IBM Certified System Administrator: AIX 6.1 Administration
+- HP Accredited Technical Professional: HP-UX 11i v3 Administrator
+- ITIL Foundation Certificate in IT Service Management
 
 ### 🤝 Support
 
